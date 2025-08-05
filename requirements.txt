@@ -1,0 +1,8 @@
+# requirements.txt
+torch
+torchvision
+wandb
+numpy
+Pillow
+matplotlib
+scikit-learn
